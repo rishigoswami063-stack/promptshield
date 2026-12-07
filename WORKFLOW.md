@@ -1,4 +1,4 @@
-# PromptShield — Master Development Workflow & Progress Tracker
+bhai ye bta # PromptShield — Master Development Workflow & Progress Tracker
 
 **Project Goal:** Build an enterprise-grade LLM Security Layer (`PromptShield`) protecting LLM applications against **Prompt Injection (Direct & Indirect), Jailbreaks, Tool Abuse, and Data/PII/Canary Leaks**, backed by a **measurable Red-Team Benchmark & Ablation Study**.
 
@@ -28,7 +28,7 @@
 | **8** | **Red-Team Benchmark & Ablation (`data/`, `benchmark.py`)** | Curated Train vs Held-Out dataset (6 attack classes + benign safe prompts) + Ablation runner (*No Shield* vs *Rules Only* vs *Rules+ML* vs *Full Shield*) computing **ASR, TPR, FPR, F1, p50 & p95 latency**. | ✅ **Done** |
 | **9** | **UI/UX Research & Design System** | Study real security consoles (Lakera Guard / Cloudflare AI Gateway / Datadog LLM) and design a crisp, animated, human-crafted theme & layout architecture. | ✅ **Done** |
 | **10** | **Interactive Frontend (`app.py`)** | Dedicated interactive controls per feature: Attack Sandbox, Layer-by-Layer Inspector, RAG & Tool Abuse Lab, Red-Team Benchmark Dashboard, Audit Logs & Policy Config. | ✅ **Done** |
-| **11** | **Full QA, `README.md`, Git Push & Cloud Deploy** | End-to-end test suite, repo size verification (`< 10 MB`), comprehensive `README.md`, GitHub public push, and Streamlit Community Cloud live deployment. | 🟡 **Ready for Push & Deploy** |
+| **11** | **Full QA, `README.md`, Git Push & Cloud Deploy** | End-to-end test suite, repo size verification (`< 10 MB`), comprehensive `README.md`, GitHub public push, and Streamlit Community Cloud live deployment. | ✅ **Done** |
 
 ---
 
@@ -64,4 +64,4 @@ RAG Docs ─────► [Content Guard] ────────┤
 - **Step 8 (2026-12-07):** Built `data/redteam_suite.json` (75 held-out cases: 60 attacks across 6 classes + 15 benign), `promptshield/benchmark.py` (4-stage ablation + metric computation), and `tests/test_benchmark.py`; all 26 tests pass (`0.542s`). Observed Full Shield benchmark: ASR `100.0% -> 3.33%`, TPR `96.67%`, FPR `6.67%`, F1 `0.975`, latency `p50=0.194ms`, `p95=0.523ms`.
 - **Step 9 (2026-12-07):** Researched Lakera Guard, Cloudflare AI Gateway, and clinical light-mode SOC telemetry UI patterns; built `promptshield/ui_theme.py` (Slate-50 clinical design system, WCAG semantic pills, `Plus Jakarta Sans` + `JetBrains Mono`, CSS slide/pulse/risk-bar animations, XSS-safe HTML component renderers) + `tests/test_ui_theme.py`; all 29 tests pass (`0.502s`).
 - **Step 10 (2026-12-07):** Upgraded `app.py` into a clean **5-Page Multi-Page Console** (`views/overview.py`, `views/sandbox.py`, `views/rag_tool.py`, `views/benchmark.py`, `views/logs_policy.py`) using Lakera-style 2-pane playground UX, crisp bordered cards (`st.container(border=True)` + `stVerticalBlockBorderWrapper` CSS), plain-English guided onboarding, and zero-jargon comparison boxes; verified all 5 pages (`ALL_5_PAGES_OK`) + 29 unit tests (`0.676s`).
-- **Step 11 (2026-12-07):** Added `README.md`, verified repo payload size (`180.74 KB`, well under `10 MB`), confirmed all 29 unit tests pass (`0.534s`), initialized Git repository (`master`/`main` ready), and prepared Streamlit Community Cloud deployment steps (awaiting user's GitHub repository URL/auth for `git push` & live public URL).
+- **Step 11 (2026-12-07):** Added `README.md`, verified repo payload size (`180.74 KB`, well under `10 MB`), confirmed all 29 unit tests pass (`0.731s`), committed clean repository on `main`, and pushed to `https://github.com/rishigoswami063-stack/promptshield` for Streamlit Community Cloud deployment.
